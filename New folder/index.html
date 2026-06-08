@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Aiyan Gulzar | Portfolio & Columns</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+    body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
+    .w3-row-padding img {margin-bottom: 12px}
+    
+    /* Sidebar styling */
+    .w3-sidebar {width: 120px; background: #111111; border-right: 1px solid #222;}
+    #main {margin-left: 120px}
+    @media only screen and (max-width: 600px) {#main {margin-left: 0}}
+
+    /* ----------------------------------------------------------------- */
+    /* PREMIUM TRANSITIONS & LAYOUT CONTROLS */
+    /* ----------------------------------------------------------------- */
+    
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Restored to your original, clean solid deep black background */
+    body {
+      background-color: #000000 !important;
+      color: #e0e0e0;
+    }
+
+    /* Scroll Reveal Base States */
+    .reveal {
+      opacity: 0;
+      transform: translateY(45px);
+      transition: all 1.2s cubic-bezier(0.215, 0.610, 0.355, 1);
+      will-change: transform, opacity;
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: all 1.2s cubic-bezier(0.215, 0.610, 0.355, 1);
+      will-change: transform, opacity;
+    }
+
+    .active {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+
+    /* Solid Black Publishing Card with clean borders */
+    .essay-card {
+      background: #0a0a0a;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 40px;
+      margin-top: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .essay-card:hover {
+      border-color: #444;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.9);
+    }
+
+    .essay-text {
+      color: #cccccc; 
+      line-height: 1.9; 
+      font-size: 15px;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    /* Premium Micro-interactions */
+    a, button, .w3-bar-item {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    }
+
+    .w3-bar-item:hover {
+      background-color: #1a1a1a !important;
+      letter-spacing: 1px;
+    }
+
+    footer a:hover {
+      color: #ffffff !important;
+      transform: scale(1.25);
+    }
+
+    .w3-input {
+      background-color: #0a0a0a !important;
+      border-bottom: 1px solid #333 !important;
+      color: #fff !important;
+      transition: all 0.4s ease;
+    }
+    .w3-input:focus {
+      border-bottom: 1px solid #fff !important;
+      background-color: #111 !important;
+      padding-left: 15px !important;
+    }
+    
+    blockquote {
+      border-left: 4px solid #fff; 
+      padding-left: 20px; 
+      margin: 30px 0; 
+      color: #e0e0e0; 
+      font-style: italic;
+      font-size: 16px;
+    }
+    </style>
+  </head>
+<body class="w3-black">
+
+<!-- Sidebar Navigation -->
+<nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
+  <img src="myphoto.png" style="width:100%">
+  <a href="#" class="w3-bar-item w3-button w3-padding-large w3-black">
+    <i class="fa fa-home w3-xxlarge"></i>
+    <p>HOME</p>
+  </a>
+  <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+    <i class="fa fa-user w3-xxlarge"></i>
+    <p>ABOUT</p>
+  </a>
+  <a href="#columns" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+    <i class="fa fa-book w3-xxlarge"></i>
+    <p>COLUMNS</p>
+  </a>
+  <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+    <i class="fa fa-envelope w3-xxlarge"></i>
+    <p>CONTACT</p>
+  </a>
+</nav>
+
+<!-- Top Navbar for Mobile -->
+<div class="w3-top w3-hide-large w3-hide-medium" id="myNavbar">
+  <div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
+    <a href="#" class="w3-bar-item w3-button" style="width:25% !important">HOME</a>
+    <a href="#about" class="w3-bar-item w3-button" style="width:25% !important">ABOUT</a>
+    <a href="#columns" class="w3-bar-item w3-button" style="width:25% !important">WRITING</a>
+    <a href="#contact" class="w3-bar-item w3-button" style="width:25% !important">CONTACT</a>
+  </div>
+</div>
+
+<!-- Page Content -->
+<div class="w3-padding-large" id="main">
+  <!-- Header/Home -->
+  <header class="w3-container w3-padding-32 w3-center w3-black" id="home">
+    <h1 class="w3-jumbo reveal"><span class="w3-hide-small">I'm</span> Aiyan Gulzar.</h1>
+    <p class="reveal" style="transition-delay: 0.1s; color: #aaa; letter-spacing: 2px;">EPISTEMOPHILE | COLUMNIST | MYTHOLOGY</p>
+    
+    <!-- RESTORED: Your photo is back to full 992x1108 width ratio to fill the screen boldly! -->
+    <img src="myphoto.png" alt="Aiyan Gulzar portrait" class="w3-image reveal" width="992" height="1108" style="transition-delay: 0.2s; margin-top: 20px;">
+  </header>
+
+  <!-- About & Bio Section -->
+  <div class="w3-content w3-justify w3-text-grey w3-padding-64 reveal" id="about">
+    <h2 class="w3-text-light-grey reveal-left">About Me</h2>
+    <hr style="width:200px" class="w3-opacity">
+    <p class="essay-text">
+      Hello and welcome! I am Aiyan Gulzar (Paul Ayan), a dedicated student and an independent writer based out of Shopian, Kashmir. As an epistemophile, my passion lies in diving deep into human knowledge, crafting insightful cultural columns, and exploring the rich world of mythology. This website is my personal digital archive where I share my deep-dive research, essays, and modern columns.
+    </p>
+    
+    <h3 class="w3-padding-16 w3-text-light-grey reveal-left">Core Focus</h3>
+    <p class="w3-wide" style="font-size: 12px; letter-spacing: 1px;">Column Writing & Essays</p>
+    <div class="w3-white" style="background: #222 !important;">
+      <div class="w3-dark-grey" style="height:12px; width:95%; background-color: #888 !important;"></div>
+    </div>
+    <p class="w3-wide" style="font-size: 12px; letter-spacing: 1px;">Mythology Research</p>
+    <div class="w3-white" style="background: #222 !important;">
+      <div class="w3-dark-grey" style="height:12px; width:85%; background-color: #555 !important;"></div>
+    </div>
+  </div>
+
+  <!-- OFFICIAL FEATURED COLUMN SECTION -->
+  <div class="w3-content w3-justify w3-padding-64 reveal" id="columns">
+    <h2 class="w3-text-light-grey reveal-left">Featured Columns</h2>
+    <hr style="width:200px" class="w3-opacity">
+    
+    <div class="essay-card reveal">
+      <span style="color: #888; font-size: 11px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase;">Social Commentary • Education</span>
+      
+      <!-- Your Official Main Title & Subheading -->
+      <h3 class="w3-text-white" style="margin-top: 8px; font-weight: bold; font-size: 28px; letter-spacing: -0.5px;">From Scarcity to Stethoscope</h3>
+      <h4 style="color: #888; font-size: 18px; margin-top: -5px; font-weight: normal; font-style: italic;">The Unseen Side of the NEET Race</h4>
+      
+      <p style="font-size: 13px; color: #555; margin-top: 15px;">By Aiyan Gulzar • Published 2026</p>
+      <hr style="border-top: 1px solid #222">
+      
+      <p class="essay-text">Every year, in the race of NEET, we hear the stories of the toppers, the coaching institutes, students with the highest scores. What we don't hear enough about are those who studied along with the toppers, whose names were in the same class or caste, looking not only to pass the exam but to also shoulder their family’s expectations. I attended one of the best and most expensive NEET coaching institutes in the valley, with good teachers, a good study material and a competitive atmosphere. What really opened up my eyes to this career path, were the students from poor and weaker economic backgrounds, and how differently and with what intensity they prepared for the exam.</p>
+      
+      <p class="essay-text">When I moved from my village to Srinagar after Class 10, my world expanded. I met people from different parts of valley some were from north Kashmir and some from south. I found students with different economic conditions. Some came from those families for whom paying coaching fees and hostel rent literally means cutting down on their household expenses. Some lived in double sharing rooms to minimize rent. Some managed food, travel and books on very limited monthly budgets. Sitting beside them in the same classroom while solving the same physics problems, I began to understand that NEET journey is not same for everyone.</p>
+      
+      <blockquote class="reveal">
+        "For lot of students from economically weaker families for them, NEET isn't just an exam it's their chance to change the direction of the whole family's life."
+      </blockquote>
+
+      <p class="essay-text">Though most of us are studying to reach our objectives and start a career, they had a far greater urgency in their studies. I found students who could not afford to buy multiple reference books but knew NCERT lines word by word, for them NCERT is a bible. I saw students who used the same old notebook for months.</p>
+      
+      <p class="essay-text">What really caught my observation was the relationship of these students with time. The privileged nature of some of these students, like mine at times too, meant that several priceless hours of theirs went over phones or procrastination around revision time. But most of these students from a backward class treated time as money, which quite obviously they couldn't afford to waste. They would attend every lecture with full attention, revise on that very day, and ask their doubts without any fear since they knew they could not afford to lag behind on that. Every lecture for them was an investment.</p>
+      
+      <p class="essay-text">Another major issue I learned from this story is the idea of having discipline without any kind of luxury. NEET requires quiet study environment, which provide a sense of having your individual space to study. It is very difficult for students to prepare in noisy rooms, yet they still somehow manage to keep their focus. Some of these students even woke up before Fajar to study, with the other one sleeping on the bed. Another factor related to their preparations is the issue of their financial positioning. For example, while other students might have bought various books like Cengage, N Awasthi, HC Verma, etc. These NEET students had to selectively choose what they thought they needed. Indeed, for many of this group of people, they had to heavily rely on NCERT books, notes from their coaching, and even books from their friends. Certainly, this seemed to create a sense of cooperation instead of competition among these people. For example, they even formed a kind of support system among themselves.</p>
+      
+      <blockquote class="reveal">
+        "I just can’t give up because everyone back home thinks that I will end up a doctor."
+      </blockquote>
+
+      <p class="essay-text">And emotional pressure, as I had quickly come to realize, had been much heavier upon their shoulders as they attempted to overcome the hurdle of exam pressure and were aware of all the sacrifices that their family was making for them. For instance, these students would come from families that were laborers, farmers, and daily wage laborers, and it would have been a huge burden and incentive for them to know that thousands of rupees were being spent on their education. For example, recall that my friend had told me how, 'I just can’t give up because everyone back home thinks that I will end up a doctor.'</p>
+      
+      <p class="essay-text">But at the same time, I realized that strength comes from struggling. I remember that whenever the test results were not satisfactory, most of these privileged students were discouraged. But I noticed that those who encountered financial problems were able to cope with these feelings of discouragement in no time. For these students, a lack of success in life was nothing new since they were always forced to get their lives together. This is because they were well aware that even attempting to quit was not an option.</p>
+      
+      <p class="essay-text">Working with them also made me realize my approach to my preparations as well. I learned to value what I already have, to utilize my time well, and to take my studies seriously. From them, I learned that in achieving success in NEET, it is not the persons who have the most resources who succeed; rather, it is the ones who are committed, dedicated, and mentally tough who succeed. Having comfort comes with having resources, but only if one is prepared to work hard and be mentally tough as well.</p>
+      
+      <p class="essay-text">I also felt that while the basic pre-requisite for any student who wishes to be a NEET did not lie in their possession of expensive gadgets or books, it lay in their having set their goal in life, being strict, being well coached, and having an indigenous system of support. Most obviously, of course, there was the need to believe, believe that their past did not preordain their future. I found that those who came from the poorest of backgrounds fought alongside those who were clearly best, not because they had more to give, but because they would fight against defeat itself.</p>
+      
+      <p class="essay-text">Today, every time I think of the journey of the NEET exam, I do not recall the formulas or the diagrams or the mock tests anymore. I also think of the silent determination of those students who did not study as comfortably as other students, but studied with hope. I learned from their struggles the true meaning of the competition with which I was surrounded. I learned that to become a doctor, it is not sufficient to be intelligent, one must have perseverance, sacrifices, and determination.</p>
+      
+      <p class="essay-text" style="font-weight: bold; color: #fff;">Lastly, it is important to note that NEET is never just an entrance. For all the poor students around the world, it is a passage, a passage from one world of poverty to another of affluence, from one world of scarcity to another of service and respect. And every time the student flips through the pages of a book, every time he or she studies an additional night, he or she is moving forward, moving forward not only for them, but also for all the waiting crowds back home.</p>
+    </div>
+  </div>
+
+  <!-- Photo Grid / Visual Gallery -->
+  <div class="w3-content w3-padding-64 reveal" id="photos">
+    <h3 class="w3-text-light-grey reveal-left">Visual Gallery</h3>
+    <hr style="width:200px; margin-bottom: 30px;" class="w3-opacity">
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div class="w3-half">
+        <img src="photo1.png" style="width:100%">
+        <img src="photo2.JPEG" style="width:100%">
+        <img src="photo3.jpg" style="width:100%">
+      </div>
+      <div class="w3-half">
+        <img src="photo4.jpg" style="width:100%">
+        <img src="photo5.jpg" style="width:100%">
+        <img src="photo6.png" style="width:100%">
+        <img src="photo7.png" style="width:100%">
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="w3-padding-64 w3-content w3-text-grey reveal" id="contact">
+    <h2 class="w3-text-light-grey reveal-left">Contact</h2>
+    <hr style="width:200px" class="w3-opacity">
+
+    <div class="w3-section">
+      <p class="reveal" style="transition-delay: 0.1s;"><i class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-margin-right"></i>Shopian, Kashmir</p>
+      <p class="reveal" style="transition-delay: 0.2s;"><i class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Phone: +91 7006474783</p>
+      <p class="reveal" style="transition-delay: 0.3s;"><i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-margin-right"> </i> Email: paulayan7544@gmail.com</p>
+    </div><br>
+    
+    <p>Let's get in touch. Send me a message:</p>
+
+ <form action="https://formspree.io/f/xykawvkj" method="POST" class="reveal">
+      <p><input class="w3-input w3-padding-16" type="text" placeholder="Name" required name="Name"></p>
+      <p><input class="w3-input w3-padding-16" type="email" placeholder="Email" required name="Email"></p>
+      <p><input class="w3-input w3-padding-16" type="text" placeholder="Subject" required name="Subject"></p>
+      <p><input class="w3-input w3-padding-16" type="text" placeholder="Message" required name="Message"></p>
+      <p>
+        <button class="w3-button w3-light-grey w3-padding-large" type="submit" style="margin-top: 15px; border-radius: 4px;">
+          <i class="fa fa-paper-plane"></i> SEND MESSAGE
+        </button>
+      </p>
+    </form>
+  </div>
+  
+  <!-- Footer Links -->
+  <footer class="w3-content w3-padding-64 w3-text-grey w3-xlarge w3-center">
+    <a href="https://www.facebook.com/pyt.ayan" target="_blank" rel="noopener noreferrer" style="color:inherit; margin: 0 10px;"><i class="fa fa-facebook-official"></i></a>
+    <a href="https://www.instagram.com/paul_ayann/" target="_blank" rel="noopener noreferrer" style="color:inherit; margin: 0 10px;"><i class="fa fa-instagram"></i></a>
+    <a href="https://x.com/paulayan3" target="_blank" rel="noopener noreferrer" style="color:inherit; margin: 0 10px;"><i class="fa fa-twitter"></i></a>
+  </footer>
+</div>
+
+<!-- SCROLL REVEAL ENGINE -->
+<script>
+  function revealElements() {
+    const reveals = document.querySelectorAll('.reveal, .reveal-left');
+    const windowHeight = window.innerHeight;
+    
+    reveals.forEach(element => {
+      const elementTop = element.getBoundingClientRect().top;
+      if (elementTop < windowHeight - 80) {
+        element.classList.add('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealElements);
+  window.addEventListener('load', revealElements);
+</script>
+
+</body>
+</html>
